@@ -3,6 +3,10 @@ test2
 
 
 ### `int32_t asBrowser(const char* const url_str)`
+宣言
+```cpp
+int32_t asBrowser(const char* const url_str)
+```
 
 引数　`url_str`：URL
 
