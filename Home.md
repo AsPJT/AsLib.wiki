@@ -1,5 +1,5 @@
 
-### 基本コード
+### 基本コード(メイン関数から抜粋)
 ```cpp
 #define ASLIB_INCLUDE_DL
 #include "AsLib.hpp"
