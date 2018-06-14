@@ -8,7 +8,7 @@
 int32_t AsMain()
 {
 	//管理クラスの宣言
-	MainControl mc(u8"SampleCode", { 960,540 }, BG_COLOR);
+	MainControl mc(u8"SampleCode", Pos2( 960,540 ), BG_COLOR);
 	return 0;
 }
 ```
@@ -23,7 +23,7 @@ int32_t AsMain()
 int32_t AsMain()
 {
 	//管理クラスの宣言
-	MC mc(u8"TitleName", { 1920,1080 }, BG_COLOR);
+	MainControl mc(u8"TitleName", Pos2( 1920,1080 ), BG_COLOR);
 
 	//読み込み
 	sceneInit(mc);
